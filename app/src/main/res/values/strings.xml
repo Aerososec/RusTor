@@ -3,4 +3,9 @@
     <string name="startup_loading">Подготовка приложения…</string>
     <string name="startup_error_title">Не удалось открыть приложение</string>
     <string name="startup_error_description">Не удалось прочитать сохранённые настройки. Попробуйте ещё раз.</string>
+
+    <string name="apk_download_channel">Скачивание приложений</string>
+    <string name="apk_download_title">Скачивание %1$s</string>
+    <string name="apk_download_in_progress">Загружается APK…</string>
+    <string name="apk_download_percent">Скачано %1$d%%</string>
 </resources>

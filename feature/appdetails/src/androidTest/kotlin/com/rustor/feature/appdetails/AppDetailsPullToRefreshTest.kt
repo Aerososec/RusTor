@@ -36,6 +36,9 @@ import androidx.compose.ui.semantics.ProgressBarRangeInfo
 import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.test.SemanticsMatcher
 import com.rustor.core.ui.R as CoreUiR
+import com.rustor.core.model.ApkDownload
+import com.rustor.core.model.DevicePackageState
+import com.rustor.feature.appdetails.details.ApkDownloadControls
 
 @RunWith(AndroidJUnit4::class)
 class AppDetailsPullToRefreshTest {
@@ -252,6 +255,27 @@ class AppDetailsPullToRefreshTest {
 
         refreshIndicator.assertDoesNotExist()
         assertAppDetailsDisplayed()
+    }
+
+    @Test
+    fun downloadedApkStartsInstallationWithoutDownloadingAgain() {
+        composeRule.setContent {
+            RusTorTheme {
+                ApkDownloadControls(
+                    download = ApkDownload.Downloaded,
+                    devicePackage = DevicePackageState(),
+                    hasApk = false,
+                    onIntent = receivedIntents::add,
+                )
+            }
+        }
+
+        composeRule.onNodeWithText(context.getString(R.string.rustor_install))
+            .performClick()
+
+        composeRule.runOnIdle {
+            assertEquals(listOf(AppDetailsIntent.InstallPackage), receivedIntents.toList())
+        }
     }
 
     private fun showScreen(uiState: AppDetailsUiState): MutableState<AppDetailsUiState> {

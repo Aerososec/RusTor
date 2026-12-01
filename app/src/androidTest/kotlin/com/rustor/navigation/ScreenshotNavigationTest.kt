@@ -228,7 +228,7 @@ class ScreenshotNavigationTest {
 
     private companion object {
         const val UI_TIMEOUT_MILLIS = 10_000L
-        const val APP_ID = "com.shatteredpixel.shatteredpixeldungeon"
+        const val APP_ID = "io.anuke.mindustry"
         const val SELECTED_SCREENSHOT_INDEX = 1
     }
 }

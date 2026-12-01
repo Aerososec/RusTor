@@ -1,0 +1,58 @@
+{
+  "categories": [
+    { "id": "finance", "title": "Финансы" },
+    { "id": "tools", "title": "Инструменты" },
+    { "id": "games", "title": "Игры" },
+    { "id": "government", "title": "Государственные" },
+    { "id": "transport", "title": "Транспорт" }
+  ],
+  "apps": [
+    {
+      "packageName": "ace.software.pocketsense",
+      "name": "Pocket Sense",
+      "developer": "software-ace",
+      "categoryId": "finance",
+      "ageRating": "8+",
+      "iconUrl": "https://fixtures.invalid/pocket-sense/icon.png",
+      "summary": "Учёт личных финансов",
+      "description": "Приложение для учёта доходов и расходов.",
+      "screenshots": [
+        "https://fixtures.invalid/pocket-sense/home.png"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "app.clearsms",
+      "name": "Clear SMS",
+      "developer": "Prakash",
+      "categoryId": "finance",
+      "ageRating": "18+",
+      "iconUrl": "https://fixtures.invalid/clear-sms/icon.png",
+      "summary": "Финансовые уведомления",
+      "description": "Приложение для просмотра и группировки финансовых SMS.",
+      "screenshots": [
+        "https://fixtures.invalid/clear-sms/inbox.png"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "io.anuke.mindustry",
+      "name": "Mindustry",
+      "developer": "Anuken",
+      "categoryId": "games",
+      "ageRating": "6+",
+      "iconUrl": "https://fixtures.invalid/mindustry/icon.png",
+      "summary": "Стратегия о строительстве фабрик",
+      "description": "Игрок строит производственные цепочки и защищает базу.",
+      "screenshots": [
+        "https://fixtures.invalid/mindustry/factory.png",
+        "https://fixtures.invalid/mindustry/defense.png",
+        "https://fixtures.invalid/mindustry/map.png"
+      ],
+      "apkUrl": null
+    }
+  ],
+  "popularAppIds": [
+    "io.anuke.mindustry"
+  ]
+}

@@ -1,11 +1,16 @@
 package com.rustor.feature.appdetails.fake
 
 import androidx.lifecycle.viewModelScope
+import com.rustor.core.domain.repository.ApkDownloadsRepository
+import com.rustor.core.domain.repository.PackageOperationsRepository
 import com.rustor.core.model.AgeRating
+import com.rustor.core.model.ApkDownload
 import com.rustor.core.model.App
 import com.rustor.core.model.AppId
 import com.rustor.core.model.Category
 import com.rustor.core.model.CategoryId
+import com.rustor.core.model.DevicePackageState
+import com.rustor.core.model.PackageAction
 import com.rustor.feature.appdetails.ui.AppDetailsIntent
 import com.rustor.feature.appdetails.ui.AppDetailsSideEffect
 import com.rustor.feature.appdetails.ui.AppDetailsUiState
@@ -13,6 +18,7 @@ import com.rustor.feature.appdetails.viewModel.AppDetailsViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.cancel
+import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.flow.toList
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.test.StandardTestDispatcher
@@ -78,7 +84,24 @@ internal suspend fun TestScope.withAppDetails(
     verify: suspend AppDetailsTestSession.() -> Unit,
 ) {
     val repository = FakeAppDetailsRepository(cachedApp).apply(configure)
-    val viewModel = AppDetailsViewModel(repository, testApp.id.value)
+
+    val downloads = object : ApkDownloadsRepository {
+        override fun observe(appId: AppId) = flowOf(ApkDownload.Idle)
+
+        override fun start(app: App) = Unit
+
+        override fun cancel(attemptId: String) = Unit
+    }
+
+    val packages = object : PackageOperationsRepository {
+        override fun observe(appId: AppId) = flowOf(DevicePackageState())
+
+        override fun start(appId: AppId, action: PackageAction) = Unit
+
+        override fun continuePending(appId: AppId) = Unit
+    }
+
+    val viewModel = AppDetailsViewModel(repository, downloads, packages, testApp.id.value)
     val effects = mutableListOf<AppDetailsSideEffect>()
 
     val effectCollection = backgroundScope.launch {

@@ -5,6 +5,8 @@ import androidx.room.Room
 import androidx.test.core.app.ApplicationProvider
 import app.cash.turbine.test
 import com.rustor.core.database.RusTorDatabase
+import com.rustor.core.database.entity.ApkDownloadEntity
+import com.rustor.core.database.entity.ApkDownloadPhase
 import com.rustor.core.database.entity.AppEntity
 import com.rustor.core.database.entity.AppWithCategory
 import com.rustor.core.database.entity.CategoryEntity
@@ -301,6 +303,33 @@ class CatalogDaoTest {
 
         assertEquals(emptyList<AppWithCategory>(), dao.observePopularApps().first())
         assertEquals(listOf("a.one", "b.two"), dao.observeFeed().first().map { it.app.id })
+    }
+
+    @Test
+    fun `catalog replacement preserves an active APK download`() = runTest {
+        val packageName = "example.calculator"
+        dao.replaceCatalog(
+            categories = listOf(category("tools")),
+            apps = listOf(app(packageName, categoryId = "tools")),
+        )
+
+        val downloads = db.apkDownloadDao()
+        val operation = ApkDownloadEntity(
+            packageName = packageName,
+            attemptId = "attempt-1",
+            apkUrl = "https://example.org/calculator.apk",
+            phase = ApkDownloadPhase.DOWNLOADING,
+            downloadedBytes = 512,
+            totalBytes = 1024,
+        )
+        downloads.save(operation)
+
+        dao.replaceCatalog(
+            categories = listOf(category("tools")),
+            apps = listOf(app(packageName, categoryId = "tools")),
+        )
+
+        assertEquals(operation, downloads.get(packageName))
     }
 
     private fun category(id: String, title: String = id) = CategoryEntity(id = id, title = title)

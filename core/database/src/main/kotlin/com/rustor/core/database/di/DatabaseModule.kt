@@ -3,6 +3,7 @@ package com.rustor.core.database.di
 import android.content.Context
 import androidx.room.Room
 import com.rustor.core.database.RusTorDatabase
+import com.rustor.core.database.dao.ApkDownloadDao
 import com.rustor.core.database.dao.CatalogDao
 import dagger.Module
 import dagger.Provides
@@ -26,6 +27,9 @@ internal object DatabaseModule {
 
     @Provides
     internal fun provideCatalogDao(db: RusTorDatabase): CatalogDao = db.catalogDao()
+
+    @Provides
+    internal fun provideApkDownloadDao(db: RusTorDatabase): ApkDownloadDao = db.apkDownloadDao()
 
     private const val DATA_BASE_NAME = "rustor.db"
 }

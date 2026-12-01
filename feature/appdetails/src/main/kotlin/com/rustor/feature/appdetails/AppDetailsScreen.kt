@@ -1,5 +1,15 @@
 package com.rustor.feature.appdetails
 
+import android.Manifest
+import android.content.ActivityNotFoundException
+import android.content.Intent
+import android.content.pm.PackageManager
+import android.net.Uri
+import android.os.Build
+import android.provider.Settings
+import android.widget.Toast
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.consumeWindowInsets
@@ -17,8 +27,12 @@ import androidx.compose.material3.pulltorefresh.PullToRefreshBox
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
@@ -28,15 +42,17 @@ import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.repeatOnLifecycle
 import com.rustor.core.model.AgeRating
+import com.rustor.core.model.ApkDownload
 import com.rustor.core.model.App
 import com.rustor.core.model.AppId
+import com.rustor.core.model.DevicePackageState
 import com.rustor.core.ui.components.bar.RusTorCategoryTopBar
-import com.rustor.core.ui.components.button.RusTorButton
 import com.rustor.core.ui.components.state.RusTorEmptyState
 import com.rustor.core.ui.components.state.RusTorErrorState
 import com.rustor.core.ui.components.state.RusTorLoadingState
 import com.rustor.core.ui.error.messageResId
 import com.rustor.core.ui.theme.RusTorTheme
+import com.rustor.feature.appdetails.details.ApkDownloadControls
 import com.rustor.feature.appdetails.details.RusTorAgeRating
 import com.rustor.feature.appdetails.details.RusTorAppDescription
 import com.rustor.feature.appdetails.details.RusTorAppDetailsHeader
@@ -86,9 +102,59 @@ fun AppDetailsRoute(
         }
     }
 
+    val context = LocalContext.current
+    var requestedNotifications by rememberSaveable { mutableStateOf(false) }
+
+    val notificationPermission = rememberLauncherForActivityResult(
+        ActivityResultContracts.RequestPermission(),
+    ) {
+        // Загрузка продолжает работать при любом ответе.
+    }
+
+    val sourceSettings = rememberLauncherForActivityResult(
+        ActivityResultContracts.StartActivityForResult(),
+    ) {
+        if (context.packageManager.canRequestPackageInstalls()) {
+            viewModel.onIntent(AppDetailsIntent.InstallPackage)
+        } else {
+            Toast.makeText(context, R.string.package_source_denied, Toast.LENGTH_LONG).show()
+        }
+    }
+
+    val handleIntent: (AppDetailsIntent) -> Unit = handle@{ intent ->
+        if (intent == AppDetailsIntent.InstallPackage &&
+            !context.packageManager.canRequestPackageInstalls()
+        ) {
+            val settings = Intent(
+                Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES,
+                Uri.fromParts("package", context.packageName, null),
+            )
+            try {
+                sourceSettings.launch(settings)
+            } catch (_: ActivityNotFoundException) {
+                Toast.makeText(context, R.string.package_settings_missing, Toast.LENGTH_LONG).show()
+            }
+            return@handle
+        }
+
+        viewModel.onIntent(intent)
+
+        val shouldAskForNotifications =
+            intent == AppDetailsIntent.StartDownload && !requestedNotifications
+
+        if (shouldAskForNotifications &&
+            Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
+            context.checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) !=
+            PackageManager.PERMISSION_GRANTED
+        ) {
+            requestedNotifications = true
+            notificationPermission.launch(Manifest.permission.POST_NOTIFICATIONS)
+        }
+    }
+
     AppDetailsScreen(
         uiState = uiState,
-        onIntent = viewModel::onIntent,
+        onIntent = handleIntent,
         onBackClick = onBackClick,
         onScreenshotClick = onScreenshotClick,
         snackbarHostState = snackbarHostState,
@@ -135,6 +201,7 @@ fun AppDetailsScreen(
                 uiState = uiState,
                 onRefresh = onRefresh,
                 onScreenshotClick = onScreenshotClick,
+                onIntent = onIntent,
                 modifier = Modifier.fillMaxSize(),
             )
         }
@@ -146,6 +213,7 @@ private fun AppDetailsBody(
     uiState: AppDetailsUiState,
     onRefresh: () -> Unit,
     onScreenshotClick: (List<String>, Int) -> Unit,
+    onIntent: (AppDetailsIntent) -> Unit,
     modifier: Modifier = Modifier,
 ) {
     when (uiState) {
@@ -182,6 +250,9 @@ private fun AppDetailsBody(
             AppDetailsContent(
                 app = uiState.app,
                 onScreenshotClick = onScreenshotClick,
+                download = uiState.download,
+                devicePackage = uiState.devicePackage,
+                onIntent = onIntent,
                 modifier = modifier,
             )
         }
@@ -192,6 +263,9 @@ private fun AppDetailsBody(
 private fun AppDetailsContent(
     app: App,
     onScreenshotClick: (List<String>, Int) -> Unit,
+    download: ApkDownload,
+    devicePackage: DevicePackageState,
+    onIntent: (AppDetailsIntent) -> Unit,
     modifier: Modifier = Modifier,
 ) {
     LazyColumn(
@@ -217,10 +291,11 @@ private fun AppDetailsContent(
         }
 
         item(key = "install") {
-            RusTorButton(
-                text = stringResource(com.rustor.feature.appdetails.R.string.rustor_install),
-                onClick = {},
-                enabled = true,
+            ApkDownloadControls(
+                download = download,
+                devicePackage = devicePackage,
+                hasApk = app.apkUrl != null,
+                onIntent = onIntent,
                 modifier = Modifier
                     .fillMaxWidth()
                     .padding(horizontal = RusTorTheme.spacing.lg),

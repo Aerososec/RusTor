@@ -49,7 +49,13 @@ dependencies {
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
     androidTestImplementation(libs.androidx.test.core.ktx)
 
-    debugImplementation(libs.androidx.datastore.preferences)
+    implementation(libs.androidx.datastore.preferences)
+
+    implementation(libs.okhttp)
+    implementation(libs.bundles.coroutines)
+
+    implementation(libs.ackpine.core)
+    implementation(libs.ackpine.ktx)
 
     implementation(project(":core:common"))
     implementation(project(":core:database"))

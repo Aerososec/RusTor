@@ -25,6 +25,7 @@ import androidx.compose.ui.unit.dp
 import com.rustor.core.ui.R
 import com.rustor.core.ui.components.annotation.ThemePreviews
 import com.rustor.core.ui.theme.RusTorTheme
+import androidx.compose.ui.graphics.Color
 
 private val CategoryIconContainerSize = 48.dp
 private val CategoryIconSize = 24.dp
@@ -67,6 +68,7 @@ fun RusTorCategoryCard(
                         imageVector = icon,
                         contentDescription = null,
                         modifier = Modifier.size(CategoryIconSize),
+                        tint = Color.Unspecified,
                     )
                 }
             }

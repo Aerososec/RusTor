@@ -17,4 +17,33 @@
     <string name="rustor_screenshot_error">Не удалось загрузить изображение</string>
     <string name="rustor_reload_screenshot">Повторить загрузку скриншота</string>
     <string name="rustor_install">Установить</string>
+
+    <string name="apk_downloading">Скачивание…</string>
+    <string name="apk_progress">Скачано %1$d%%</string>
+    <string name="apk_cancel">Отменить загрузку</string>
+    <string name="apk_downloaded">APK скачан</string>
+    <string name="apk_other_active">Скачивается другое приложение</string>
+    <string name="apk_unavailable">Установка недоступна</string>
+    <string name="apk_error_start">Не удалось начать загрузку APK.</string>
+    <string name="apk_error_transfer">Не удалось скачать или сохранить файл. Проверьте сеть и свободное место.</string>
+    <string name="apk_error_http">Сервер не отдал APK. Попробуйте позже.</string>
+    <string name="apk_error_invalid">Файл повреждён или относится к другому приложению.</string>
+    <string name="apk_error_interrupted">Загрузка была прервана. Можно начать заново.</string>
+    <string name="apk_error_storage">Не удалось прочитать или сохранить состояние загрузки.</string>
+
+    <string name="apk_fetch">Скачать APK</string>
+    <string name="package_installed">Установлено</string>
+    <string name="package_uninstall">Удалить приложение</string>
+    <string name="package_continue">Продолжить</string>
+    <string name="package_install_pending">Идёт установка. Если окно подтверждения закрыто, нажмите «Продолжить».</string>
+    <string name="package_uninstall_pending">Идёт удаление. Если окно подтверждения закрыто, нажмите «Продолжить».</string>
+    <string name="package_source_denied">Для установки разрешите установку приложений из RusTor.</string>
+    <string name="package_settings_missing">Не удалось открыть настройки источника установки.</string>
+    <string name="package_apk_missing">Скачанный APK недоступен. Скачайте его заново.</string>
+    <string name="package_interrupted">Операция прервана. Можно попробовать ещё раз.</string>
+    <string name="package_blocked">Android заблокировал операцию. Проверьте ограничения устройства.</string>
+    <string name="package_incompatible">Android не может установить этот APK на устройство.</string>
+    <string name="package_conflict">APK конфликтует с уже установленным пакетом.</string>
+    <string name="package_storage_error">Не удалось завершить операцию. Проверьте свободное место.</string>
+    <string name="package_unknown_error">Не удалось завершить операцию. Попробуйте ещё раз.</string>
 </resources>

@@ -8,6 +8,6 @@ enum class UiError {
 
 fun AppException.toUiError(): UiError = when (this) {
     is AppException.NoInternet, is AppException.Timeout -> UiError.NoConnection
-    is AppException.Parsing -> UiError.ServiceUnavailable
+    is AppException.Parsing, is AppException.ServiceUnavailable -> UiError.ServiceUnavailable
     is AppException.Unknown -> UiError.Unknown
 }

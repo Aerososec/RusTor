@@ -1,0 +1,15 @@
+{
+  "app.organicmaps": {
+    "categoryId": "transport",
+    "ageRating": "0+",
+    "sourceUrl": "https://www.rustore.ru/catalog/app/app.organicmaps",
+    "developer": "Organic Maps",
+    "developerSourceUrl": "https://play.google.com/store/apps/details?id=app.organicmaps"
+  },
+  "io.anuke.mindustry": {
+    "ageRating": "6+",
+    "sourceUrl": "https://www.rustore.ru/catalog/app/io.anuke.mindustry",
+    "developer": "Anuken",
+    "developerSourceUrl": "https://www.rustore.ru/catalog/app/io.anuke.mindustry"
+  }
+}

@@ -232,6 +232,6 @@ class SearchNavigationTest {
 
     private companion object {
         const val UI_TIMEOUT_MILLIS = 10_000L
-        const val SEARCH_QUERY = "копил"
+        const val SEARCH_QUERY = "pocket sen"
     }
 }

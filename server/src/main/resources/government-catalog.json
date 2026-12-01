@@ -1,0 +1,582 @@
+{
+  "categories": [
+    {
+      "id": "government",
+      "title": "Государственные"
+    }
+  ],
+  "apps": [
+    {
+      "packageName": "ru.rostel",
+      "name": "Госуслуги",
+      "developer": "Министерство цифрового развития, связи и массовых коммуникаций Российской Федерации",
+      "categoryId": "government",
+      "ageRating": "0+",
+      "iconUrl": "https://static.rustore.ru/2026/2/19/d7/apk/537791/content/ICON/b2916730-6a34-4ebe-aedf-df926e807741.png",
+      "summary": "Официальное приложение Госуслуг",
+      "description": "Мобильный доступ к государственным услугам и личному кабинету на портале Госуслуг.",
+      "screenshots": [
+        "https://static.rustore.ru/2025/11/25/ac/apk/537791/content/SCREENSHOT/a8b8dd05-fc73-4cbb-8ae5-7d9ea578db2f.png",
+        "https://static.rustore.ru/2025/11/25/0d/apk/537791/content/SCREENSHOT/a22d257d-e361-48f3-b0db-04d42a12e88b.png",
+        "https://static.rustore.ru/2025/11/25/25/apk/537791/content/SCREENSHOT/eca9e98f-b5ae-4a7e-b28a-85a1d1e3987b.png",
+        "https://static.rustore.ru/2025/11/25/41/apk/537791/content/SCREENSHOT/da47acce-30a0-4c34-9e06-0f8ddb302380.png",
+        "https://static.rustore.ru/2025/11/25/e2/apk/537791/content/SCREENSHOT/fb843364-8a62-4b6d-9fe0-cb218bfd7bea.png",
+        "https://static.rustore.ru/2025/11/25/e3/apk/537791/content/SCREENSHOT/3ec2aec8-89ad-4590-b12c-f901044692b5.png"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "ru.gosuslugi.goskey",
+      "name": "Госключ",
+      "developer": "Министерство цифрового развития, связи и массовых коммуникаций Российской Федерации",
+      "categoryId": "government",
+      "ageRating": "0+",
+      "iconUrl": "https://static.rustore.ru/e41c56ed-438f-4f59-9063-9d882ac16012",
+      "summary": "Мобильная электронная подпись",
+      "description": "Электронная подпись для подписания документов со смартфона.",
+      "screenshots": [
+        "https://static.rustore.ru/2025/10/14/4b/apk/2096319/content/SCREENSHOT/8456d88d-6b79-43dc-8678-55c0387d907e.png",
+        "https://static.rustore.ru/2025/10/14/ea/apk/2096319/content/SCREENSHOT/09f01e54-6b2b-43c0-8e84-00312e39e711.png",
+        "https://static.rustore.ru/2025/10/14/bd/apk/2096319/content/SCREENSHOT/f1f5a823-e91d-46ed-9333-8517b0b92463.png",
+        "https://static.rustore.ru/2025/10/14/fe/apk/2096319/content/SCREENSHOT/05ecc22b-4764-45a2-b936-f0f25874551f.png",
+        "https://static.rustore.ru/2025/10/14/e7/apk/2096319/content/SCREENSHOT/bf410c2b-d7b1-47f5-a2fe-4d9ed6108e63.png",
+        "https://static.rustore.ru/2025/10/14/f3/apk/2096319/content/SCREENSHOT/a8c0f574-3c2d-421b-9876-bc49e23fa65b.png",
+        "https://static.rustore.ru/2025/10/14/07/apk/2096319/content/SCREENSHOT/8aefe05f-7038-471e-b51f-cf6b338f3adf.png",
+        "https://static.rustore.ru/2025/10/14/06/apk/2096319/content/SCREENSHOT/56736557-28ec-41f2-94ea-643a46c6783b.png"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "com.gnivts.selfemployed",
+      "name": "Мой налог",
+      "developer": "АО ГНИВЦ",
+      "categoryId": "government",
+      "ageRating": "0+",
+      "iconUrl": "https://static.rustore.ru/apk/260979647/content/ICON/872e1ed1-c456-483e-be43-6f550a210d2c.png",
+      "summary": "Приложение для самозанятых",
+      "description": "Сервис ФНС для учёта доходов самозанятых и оформления чеков.",
+      "screenshots": [
+        "https://static.rustore.ru/apk/260979647/content/SCREENSHOT/0394da91-033c-49c6-8f71-5eb1bbc87c47.png",
+        "https://static.rustore.ru/apk/260979647/content/SCREENSHOT/2d4c37c6-769a-44a3-9983-f34737154ddb.png",
+        "https://static.rustore.ru/apk/260979647/content/SCREENSHOT/72f5732c-2bf0-4f3d-9685-bac9aceae4f6.png",
+        "https://static.rustore.ru/apk/260979647/content/SCREENSHOT/a91ae31a-4d0f-4879-8878-fc398daf57bf.png",
+        "https://static.rustore.ru/apk/260979647/content/SCREENSHOT/ecf96491-25be-457e-a1c4-869ad8a9cf4f.png",
+        "https://static.rustore.ru/apk/260979647/content/SCREENSHOT/fd14b640-050b-4ef4-b169-d44bcaff80be.png"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "ru.sigma.gisgkh",
+      "name": "Госуслуги Дом",
+      "developer": "Оператор информационной системы",
+      "categoryId": "government",
+      "ageRating": "0+",
+      "iconUrl": "https://static.rustore.ru/2026/3/18/b8/apk/2039893695/content/ICON/e54d3b9e-40c6-4ec2-ad94-867947e6c828.png",
+      "summary": "Решайте жилищные вопросы",
+      "description": "Сервисы для жителей многоквартирных домов по вопросам жилья и коммунальных услуг.",
+      "screenshots": [
+        "https://static.rustore.ru/2026/10/27/da/apk/2039893695/content/SCREENSHOT/32d07d20-cf39-4c0c-9406-5645d11bc698.png",
+        "https://static.rustore.ru/2026/10/27/f9/apk/2039893695/content/SCREENSHOT/03d35737-767c-4cc6-9ef0-d782da785a10.png",
+        "https://static.rustore.ru/2026/9/11/07/apk/2039893695/content/SCREENSHOT/40e5a74d-2ca7-4339-9794-96efa1611ba3.png",
+        "https://static.rustore.ru/apk/2039893695/content/SCREENSHOT/57402c6d-8dbd-4d39-905a-191a81e7f1eb.png",
+        "https://static.rustore.ru/apk/2039893695/content/SCREENSHOT/25c84b3c-69a2-45b0-9738-c54483d765c9.png",
+        "https://static.rustore.ru/apk/2039893695/content/SCREENSHOT/f20aba22-b7ff-4151-8eea-e74977a037f8.png",
+        "https://static.rustore.ru/2026/5/8/28/apk/2039893695/content/SCREENSHOT/ed0318ba-3ad7-4c15-b907-f1ebbf65ee19.png",
+        "https://static.rustore.ru/2026/2/17/5d/apk/2039893695/content/SCREENSHOT/bfa28e08-27db-4742-ae65-177180fd80a0.png",
+        "https://static.rustore.ru/apk/2039893695/content/SCREENSHOT/c78f3b6e-0686-42b2-aeeb-ffb50db483f4.png"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "ru.gosuslugi.culture",
+      "name": "Госуслуги Культура",
+      "developer": "Министерство цифрового развития, связи и массовых коммуникаций Российской Федерации",
+      "categoryId": "government",
+      "ageRating": "0+",
+      "iconUrl": "https://static.rustore.ru/2026/3/11/c0/apk/554943/content/ICON/23bdcfde-b816-46b1-8ada-25778dd01e4e.png",
+      "summary": "Покупка билетов на культурные события",
+      "description": "Поиск культурных мероприятий и оформление билетов.",
+      "screenshots": [
+        "https://static.rustore.ru/apk/554943/content/SCREENSHOT/c6e8dcc8-d7d3-4caf-95fe-0ed4bad9a698.jpg",
+        "https://static.rustore.ru/apk/554943/content/SCREENSHOT/33378187-b2eb-46a4-ab1b-6e1bf41ae1d8.jpg",
+        "https://static.rustore.ru/apk/554943/content/SCREENSHOT/54aedd21-42fb-43d3-9230-45a3a899693e.jpg",
+        "https://static.rustore.ru/apk/554943/content/SCREENSHOT/ff4af2ed-87b4-46c5-a405-7bd0c9b0b522.jpg",
+        "https://static.rustore.ru/apk/554943/content/SCREENSHOT/b74628bd-6525-4859-89fd-959a53c5b0ee.jpg",
+        "https://static.rustore.ru/apk/554943/content/SCREENSHOT/22e4355d-44d2-40b8-946c-eeb3374c93c0.jpg"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "ru.gosuslugi.auto",
+      "name": "Госуслуги Авто",
+      "developer": "Министерство цифрового развития, связи и массовых коммуникаций Российской Федерации",
+      "categoryId": "government",
+      "ageRating": "0+",
+      "iconUrl": "https://static.rustore.ru/2026/2/3/ca/apk/553151/content/ICON/2ec7b080-895d-4517-b00a-4b9b74c2f0d0.png",
+      "summary": "Электронные сервисы для автовладельцев",
+      "description": "Документы и государственные сервисы для водителей и владельцев автомобилей.",
+      "screenshots": [
+        "https://static.rustore.ru/apk/553151/content/SCREENSHOT/4e9b2bf7-0dd1-4e32-94f4-4d55bdf9618d.png",
+        "https://static.rustore.ru/apk/553151/content/SCREENSHOT/474d17a3-9d01-469b-9c7a-1561b6544aad.png",
+        "https://static.rustore.ru/apk/553151/content/SCREENSHOT/24c20566-4a60-4e49-ac57-ce58b3def9aa.png",
+        "https://static.rustore.ru/apk/553151/content/SCREENSHOT/4e2bdfa1-fb7f-43d1-b99c-d78d5031e60c.png",
+        "https://static.rustore.ru/apk/553151/content/SCREENSHOT/59aaedc9-f634-47a3-90d1-47e8202ca682.png",
+        "https://static.rustore.ru/apk/553151/content/SCREENSHOT/826cd353-794b-4bb2-9386-ce003264d75d.png",
+        "https://static.rustore.ru/apk/553151/content/SCREENSHOT/6c36cdac-5c94-4a68-afb6-a293a14e6649.png"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "ru.mos.amina.app",
+      "name": "Амина",
+      "developer": "Информационный город ГКУ",
+      "categoryId": "government",
+      "ageRating": "0+",
+      "iconUrl": "https://static.rustore.ru/apk/2063638092/content/ICON/68825636-2aaa-4836-8af3-e01fb9a7c798.png",
+      "summary": "Приложение для иностранных граждан, прибывающих в Московский регион.",
+      "description": "Московский региональный сервис для иностранных граждан.",
+      "screenshots": [
+        "https://static.rustore.ru/2026/6/5/5d/apk/2063638092/content/SCREENSHOT/90f3809d-cdf8-47b6-b246-6b1d0ae565ce.jpg",
+        "https://static.rustore.ru/2026/6/5/d7/apk/2063638092/content/SCREENSHOT/bbe8ad19-445b-449b-8e2e-0181145e4d1a.jpg",
+        "https://static.rustore.ru/2026/6/5/90/apk/2063638092/content/SCREENSHOT/80376489-81ee-4664-890d-455dd9576d0f.jpg"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "ru.gnivc.lkip",
+      "name": "Личный кабинет предпринимателя",
+      "developer": "АО ГНИВЦ",
+      "categoryId": "government",
+      "ageRating": "0+",
+      "iconUrl": "https://static.rustore.ru/apk/218443455/content/ICON/3d832872-a754-4f07-9455-b074744f5e1e.png",
+      "summary": "Личный кабинет предпринимателя",
+      "description": "Мобильный доступ индивидуального предпринимателя к личному кабинету ФНС.",
+      "screenshots": [
+        "https://static.rustore.ru/apk/218443455/content/SCREENSHOT/77458a30-a977-45fd-8f8b-9bedd8f3b571.jpg",
+        "https://static.rustore.ru/apk/218443455/content/SCREENSHOT/eb2ed78e-823c-4825-aee2-eef048ec72c6.jpg",
+        "https://static.rustore.ru/apk/218443455/content/SCREENSHOT/9ad3e919-b0d8-468e-bf3a-ef50fbeeebf9.jpg",
+        "https://static.rustore.ru/apk/218443455/content/SCREENSHOT/c02745d1-23a9-471d-b28a-fef9f58358c1.jpg",
+        "https://static.rustore.ru/apk/218443455/content/SCREENSHOT/6444d02b-75a4-4b2c-ae7a-9937b6b25f84.jpg",
+        "https://static.rustore.ru/apk/218443455/content/SCREENSHOT/68896441-aff3-4048-a6a8-f5de56d932ca.jpg",
+        "https://static.rustore.ru/apk/218443455/content/SCREENSHOT/80f04c13-55a3-431a-a62a-e154c1f79483.jpg"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "ru.mos.app",
+      "name": "Моя Москва — приложение mos.ru",
+      "developer": "Информационный город ГКУ",
+      "categoryId": "government",
+      "ageRating": "12+",
+      "iconUrl": "https://static.rustore.ru/34d39d14-e9c5-4af8-9b42-578d7659086d",
+      "summary": "Быстрый доступ к сервисам портала mos.ru",
+      "description": "Городские услуги портала mos.ru в одном приложении.",
+      "screenshots": [
+        "https://static.rustore.ru/2026/11/3/9c/apk/455871/content/SCREENSHOT/c941b0d4-2162-4b1f-a4d9-1cf2c04909b9.png",
+        "https://static.rustore.ru/2026/11/3/8d/apk/455871/content/SCREENSHOT/aaa71e67-a3fd-4bf9-a67d-17b5b647c3cf.png",
+        "https://static.rustore.ru/2026/11/3/c3/apk/455871/content/SCREENSHOT/8a856b5b-0e63-4896-8fb2-4365f622734d.png",
+        "https://static.rustore.ru/2026/11/3/e7/apk/455871/content/SCREENSHOT/9b688483-7b82-4846-8ac4-cdf6caf05987.png",
+        "https://static.rustore.ru/2026/11/3/6b/apk/455871/content/SCREENSHOT/24112424-de6f-40ef-844e-f607bcb5bf36.png",
+        "https://static.rustore.ru/2026/11/3/0a/apk/455871/content/SCREENSHOT/fd924026-62aa-4ac1-89e6-71fd70caad6f.png",
+        "https://static.rustore.ru/2026/11/3/01/apk/455871/content/SCREENSHOT/99dfde7f-288f-4c1c-ba9f-237c2d32764b.png"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "ru.gosuslugi.pos",
+      "name": "Госуслуги Решаем вместе",
+      "developer": "Министерство цифрового развития, связи и массовых коммуникаций Российской Федерации",
+      "categoryId": "government",
+      "ageRating": "0+",
+      "iconUrl": "https://static.rustore.ru/2026/4/1/91/apk/566975/content/ICON/0e6d60d3-0cac-44d1-a4f8-59793ee2dd42.png",
+      "summary": "Отправить сообщение в органы власти",
+      "description": "Сервис для обращений в органы власти и получения ответов.",
+      "screenshots": [
+        "https://static.rustore.ru/2025/9/24/bb/apk/566975/content/SCREENSHOT/f020ba46-b357-4680-acaf-69e5144b3b2e.png",
+        "https://static.rustore.ru/2025/9/24/90/apk/566975/content/SCREENSHOT/367153e8-5f78-4949-9f7e-1e735c24d3d2.png",
+        "https://static.rustore.ru/2025/9/24/42/apk/566975/content/SCREENSHOT/6df3f6f4-9974-4806-85e9-d62e3ca0655b.png",
+        "https://static.rustore.ru/2025/9/24/02/apk/566975/content/SCREENSHOT/6fa53370-87a3-4987-b566-e34b3647d8b3.png",
+        "https://static.rustore.ru/2025/9/24/86/apk/566975/content/SCREENSHOT/43bacb78-36e9-4f29-8a73-1c8e7112c3cb.png"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "ru.rtlabs.mobile.ebs.gosuslugi.android",
+      "name": "Госуслуги Биометрия",
+      "developer": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"ЦЕНТР БИОМЕТРИЧЕСКИХ ТЕХНОЛОГИЙ\"",
+      "categoryId": "government",
+      "ageRating": "0+",
+      "iconUrl": "https://static.rustore.ru/apk/1622086847/content/ICON/62052929-0f57-4be0-9e78-d7ebb8d80068.png",
+      "summary": "Единая биометрическая система",
+      "description": "Мобильный доступ к сервисам Единой биометрической системы.",
+      "screenshots": [
+        "https://static.rustore.ru/apk/1622086847/content/SCREENSHOT/5d2e6329-2efe-4f75-b898-4e2f9ca55f8a.png",
+        "https://static.rustore.ru/apk/1622086847/content/SCREENSHOT/59e888fa-1c58-46cf-8c26-1efca7f2e517.png",
+        "https://static.rustore.ru/apk/1622086847/content/SCREENSHOT/77aad3e9-6373-4db9-8db0-77409b13cd2f.png",
+        "https://static.rustore.ru/apk/1622086847/content/SCREENSHOT/e0585eb1-18ef-4046-a025-91bc4ba52d90.png",
+        "https://static.rustore.ru/apk/1622086847/content/SCREENSHOT/198bdd5e-454d-4f64-9a0d-d6be19d9ee40.png",
+        "https://static.rustore.ru/apk/1622086847/content/SCREENSHOT/740787a7-c087-4297-adae-c12b3ec7a9d5.png",
+        "https://static.rustore.ru/apk/1622086847/content/SCREENSHOT/314d09cc-ddad-4e60-9364-a4555579e0bb.png",
+        "https://static.rustore.ru/apk/1622086847/content/SCREENSHOT/1d1397d4-2bdb-4e22-889d-08e64f3555ea.png",
+        "https://static.rustore.ru/apk/1622086847/content/SCREENSHOT/43608e5a-5052-4a28-a729-c608560e7fa4.png"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "ru.fanid",
+      "name": "Госуслуги Карта болельщика",
+      "developer": "Министерство цифрового развития, связи и массовых коммуникаций Российской Федерации",
+      "categoryId": "government",
+      "ageRating": "0+",
+      "iconUrl": "https://static.rustore.ru/apk/953006527/content/ICON/251c666f-67e2-496d-8813-1e6fc6c3a376.png",
+      "summary": "Карта болельщика - электронные билеты с QR-кодом для прохода на стадион",
+      "description": "Карта болельщика и электронные билеты для входа на стадион.",
+      "screenshots": [
+        "https://static.rustore.ru/2026/9/29/91/apk/953006527/content/SCREENSHOT/36468bfc-cf0c-4c0e-8261-3ff723154a47.png",
+        "https://static.rustore.ru/2026/9/29/0c/apk/953006527/content/SCREENSHOT/980c6aee-3172-46e2-b73b-348769584965.png",
+        "https://static.rustore.ru/2026/9/29/19/apk/953006527/content/SCREENSHOT/3fcd1827-0453-499a-a60b-5f4b3ad79f4d.png",
+        "https://static.rustore.ru/2026/9/29/a3/apk/953006527/content/SCREENSHOT/6b3ba243-2cf8-4f0b-87ee-b0babfb08789.png",
+        "https://static.rustore.ru/2026/9/29/90/apk/953006527/content/SCREENSHOT/1a6739c6-8ca4-4037-9c6a-f5ad166174c6.png",
+        "https://static.rustore.ru/2026/9/29/ac/apk/953006527/content/SCREENSHOT/b324c8c1-29bf-4dbb-8ef5-d71ed7cab3f8.png"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "ru.altarix.mos.pgu",
+      "name": "Госуслуги Москвы",
+      "developer": "Информационный город ГКУ",
+      "categoryId": "government",
+      "ageRating": "0+",
+      "iconUrl": "https://static.rustore.ru/2025/10/10/88/apk/452031/content/ICON/c9782281-29bb-4d49-a981-7d18d1a8f7b6.png",
+      "summary": "Услуги города - всегда рядом",
+      "description": "Государственные услуги и городские сервисы для жителей Москвы.",
+      "screenshots": [
+        "https://static.rustore.ru/2025/10/10/ac/apk/452031/content/SCREENSHOT/2f01f726-532a-4b9e-a755-a4f28e54a9c4.png",
+        "https://static.rustore.ru/2025/10/10/73/apk/452031/content/SCREENSHOT/452f4b69-6ea5-4324-b645-8a219244083d.png",
+        "https://static.rustore.ru/2025/10/10/a7/apk/452031/content/SCREENSHOT/4f5cdd46-94c3-4275-be42-b01ec836d254.png",
+        "https://static.rustore.ru/2025/10/10/42/apk/452031/content/SCREENSHOT/02c8c74f-4d0a-40cf-a023-ed4e2d6dbb8f.png",
+        "https://static.rustore.ru/2025/10/10/65/apk/452031/content/SCREENSHOT/b33ae34e-e738-4692-8917-edef12f7a637.png",
+        "https://static.rustore.ru/2025/10/10/56/apk/452031/content/SCREENSHOT/a382699c-8566-4410-a6d2-3a1efff57ece.png",
+        "https://static.rustore.ru/2025/10/10/7c/apk/452031/content/SCREENSHOT/bcbf84a9-6f3e-4533-9837-09bb103701da.png"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "ru.mosreg.uslugi.mobile.beta",
+      "name": "Добродел",
+      "developer": "ГОСУДАРСТВЕННОЕ БЮДЖЕТНОЕ УЧРЕЖДЕНИЕ МОСКОВСКОЙ ОБЛАСТИ \"ЦЕНТР РАЗВИТИЯ ЦИФРОВЫХ ТЕХНОЛОГИЙ\"",
+      "categoryId": "government",
+      "ageRating": "0+",
+      "iconUrl": "https://static.rustore.ru/apk/1085119/content/ICON/422f4b88-3595-4b2d-8da6-f190557f3f83.png",
+      "summary": "Добродел",
+      "description": "Региональный сервис обратной связи для жителей Московской области.",
+      "screenshots": [
+        "https://static.rustore.ru/apk/1085119/content/SCREENSHOT/f9813933-f235-44cd-8d2f-930d73102e0b.jpg",
+        "https://static.rustore.ru/apk/1085119/content/SCREENSHOT/2b81699e-0f1d-46ad-ac5b-6f62c32070ac.jpg",
+        "https://static.rustore.ru/apk/1085119/content/SCREENSHOT/cdc293b6-c541-4a65-9509-f0441ed5bfa3.jpg",
+        "https://static.rustore.ru/apk/1085119/content/SCREENSHOT/d940bc86-4bce-4679-a1a3-37df90fba343.jpg",
+        "https://static.rustore.ru/apk/1085119/content/SCREENSHOT/53d1b8af-adfc-4f66-818b-4ce6e294e458.jpg"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "ru.mos.ed",
+      "name": "Электронный дом Москва",
+      "developer": "Информационный город ГКУ",
+      "categoryId": "government",
+      "ageRating": "0+",
+      "iconUrl": "https://static.rustore.ru/2026/6/4/f2/apk/460735/content/ICON/0c24b540-d142-4e96-8ab1-4a311f75be9e.png",
+      "summary": "Управляй домом онлайн",
+      "description": "Городская платформа для жителей московских многоквартирных домов.",
+      "screenshots": [
+        "https://static.rustore.ru/2026/6/4/f3/apk/460735/content/SCREENSHOT/10248f65-992b-4f9f-82b1-60592b830142.png",
+        "https://static.rustore.ru/2026/6/4/63/apk/460735/content/SCREENSHOT/fda2f50e-093b-43cd-ac28-fd69fb113fe1.png",
+        "https://static.rustore.ru/2026/6/4/11/apk/460735/content/SCREENSHOT/566ff8d8-5ae3-4e83-b2e3-92e4df2aad21.png",
+        "https://static.rustore.ru/2026/6/4/cf/apk/460735/content/SCREENSHOT/3a4fd778-0043-44ff-bb70-34e8c92a5f54.png",
+        "https://static.rustore.ru/2026/6/4/zz/apk/460735/content/SCREENSHOT/99704e76-1f64-46bc-8fd4-dd04ee9eae07.png",
+        "https://static.rustore.ru/2026/6/4/35/apk/460735/content/SCREENSHOT/919e7b17-9a5e-4a58-bf8a-25055753b446.png",
+        "https://static.rustore.ru/2026/6/4/ef/apk/460735/content/SCREENSHOT/c8700e6a-9ac9-4d74-98ec-3320f5c0221f.png"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "io.citizens.security",
+      "name": "МЧС России",
+      "developer": "Информационно-аналитический центр МЧС России",
+      "categoryId": "government",
+      "ageRating": "0+",
+      "iconUrl": "https://static.rustore.ru/apk/995336127/content/ICON/5b4f76da-b12e-48fe-90d5-0fc0499a4a93.png",
+      "summary": "МЧС России",
+      "description": "Мобильный сервис МЧС России с информацией по безопасности.",
+      "screenshots": [
+        "https://static.rustore.ru/apk/995336127/content/SCREENSHOT/ce125639-1f85-4b4d-b37f-ddce7598f446.png",
+        "https://static.rustore.ru/apk/995336127/content/SCREENSHOT/93ef6cf3-0668-4d60-be1c-9528792574b2.png",
+        "https://static.rustore.ru/apk/995336127/content/SCREENSHOT/82dd47a1-8877-4a76-97c4-0e7c0113d65d.png",
+        "https://static.rustore.ru/apk/995336127/content/SCREENSHOT/32852fda-91f7-40a4-95fe-2086edf9acaf.png"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "ru.aisa.android.yanao",
+      "name": "Морошка",
+      "developer": "Департамент информационных технологий и связи Ямало-Ненецкого автономного округа",
+      "categoryId": "government",
+      "ageRating": "0+",
+      "iconUrl": "https://static.rustore.ru/apk/2063556957/content/ICON/2215c856-7191-412b-83bb-9097ef07aeb1.png",
+      "summary": "Единая карта жителя Ямала",
+      "description": "Цифровая карта жителя Ямало-Ненецкого автономного округа.",
+      "screenshots": [
+        "https://static.rustore.ru/apk/2063556957/content/SCREENSHOT/59e2fcab-b616-4e56-acb3-638ec35613c3.png",
+        "https://static.rustore.ru/apk/2063556957/content/SCREENSHOT/4eb127ae-a4cb-4759-80b1-1f0f9cfaec41.png",
+        "https://static.rustore.ru/apk/2063556957/content/SCREENSHOT/8151282d-1abc-49bf-b80d-839da056299f.png",
+        "https://static.rustore.ru/apk/2063556957/content/SCREENSHOT/31791d54-e61d-41d8-8420-edba8cb318e8.png"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "ru.mos.cms.erzapp",
+      "name": "ЕРЗ. Мои задания",
+      "developer": "Информационный город ГКУ",
+      "categoryId": "government",
+      "ageRating": "0+",
+      "iconUrl": "https://static.rustore.ru/apk/2063628998/content/ICON/461cf6a2-24a5-4eb3-8e0b-24f5b0f5ad07.png",
+      "summary": "\"ЕРЗ.Мои задания\": получать задания, отслеживать прогресс, отправлять отчеты",
+      "description": "Рабочее приложение для получения заданий, учёта их выполнения и отправки отчётов.",
+      "screenshots": [
+        "https://static.rustore.ru/apk/2063628998/content/SCREENSHOT/9e39c188-fca7-4319-b54f-1cf7cb789c87.jpg",
+        "https://static.rustore.ru/apk/2063628998/content/SCREENSHOT/57a0a19e-5751-42a9-8137-dbe8ba7a06f9.jpg",
+        "https://static.rustore.ru/apk/2063628998/content/SCREENSHOT/c47799f6-48e2-42d7-9c3a-f61faa96e13f.jpg",
+        "https://static.rustore.ru/apk/2063628998/content/SCREENSHOT/1c5be9c5-cc6f-41b9-9091-c1016112d199.jpg"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "ru.belregion.belgoroddrone",
+      "name": "Что по небу?",
+      "developer": "Министерство цифрового развития Белгородской области",
+      "categoryId": "government",
+      "ageRating": "0+",
+      "iconUrl": "https://static.rustore.ru/2026/9/18/8e/apk/2063751610/content/ICON/88c18deb-2258-48c3-8fd7-a144af788a39.jpg",
+      "summary": "Приложение для озвучивания сообщений об опасности БПЛА",
+      "description": "Звуковые уведомления об опасности БПЛА в Белгородской области.",
+      "screenshots": [
+        "https://static.rustore.ru/2026/9/23/1e/apk/2063751610/content/SCREENSHOT/386c0a42-3d33-4f7e-9cab-221561bc84ff.png",
+        "https://static.rustore.ru/2026/9/23/d6/apk/2063751610/content/SCREENSHOT/0a688928-9636-47d8-8ecc-6076b1589afe.png",
+        "https://static.rustore.ru/2026/9/23/11/apk/2063751610/content/SCREENSHOT/3592fcc1-bd6c-491d-a948-b1441b75fe8b.png",
+        "https://static.rustore.ru/2026/9/23/b0/apk/2063751610/content/SCREENSHOT/9e2988cc-6f2e-42cf-a2be-14851eb48284.png"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "com.uip.gosuslugi2",
+      "name": "Услуги РТ",
+      "developer": "ГКУ \"ЦЦТ РТ\"",
+      "categoryId": "government",
+      "ageRating": "0+",
+      "iconUrl": "https://static.rustore.ru/b55011bd-7807-4320-94f7-0b24033494da",
+      "summary": "Государственные услуги РТ",
+      "description": "Мобильный доступ к государственным услугам Республики Татарстан.",
+      "screenshots": [
+        "https://static.rustore.ru/153129e7-c910-4b52-9d90-bcd91cbaa4b6",
+        "https://static.rustore.ru/41e2c99b-0e06-44a9-9492-0f90c9d7578c",
+        "https://static.rustore.ru/94a02320-44df-4d3c-b4bc-1fde133edd00",
+        "https://static.rustore.ru/a8bbed3a-2eaf-4e08-b59c-3b84b29c0b9e"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "ru.csarm.sreda",
+      "name": "Среда",
+      "developer": "VK Tech",
+      "categoryId": "government",
+      "ageRating": "0+",
+      "iconUrl": "https://static.rustore.ru/apk/2063639036/content/ICON/a9fd1dc1-d4b5-48f1-88b3-369058f00330.png",
+      "summary": "Сервисы для коммуникации между работниками в органах публичной власти",
+      "description": "Сервис рабочего общения для сотрудников органов публичной власти.",
+      "screenshots": [
+        "https://static.rustore.ru/apk/2063639036/content/SCREENSHOT/a946a657-0271-494b-ae71-0f72bbf40309.png",
+        "https://static.rustore.ru/apk/2063639036/content/SCREENSHOT/0a5d934d-e3b6-43b9-b2ff-67510973024e.png",
+        "https://static.rustore.ru/apk/2063639036/content/SCREENSHOT/27905a11-44de-4cda-b392-7051100e0c99.png",
+        "https://static.rustore.ru/apk/2063639036/content/SCREENSHOT/6d5fe2e0-a19d-4f59-8020-ceb4d6a96129.png",
+        "https://static.rustore.ru/apk/2063639036/content/SCREENSHOT/16ff2b83-8e2a-4ddb-a5d7-b194b31b470d.png",
+        "https://static.rustore.ru/apk/2063639036/content/SCREENSHOT/cb2ce596-2f8e-4ec1-a10a-29a2204a3f05.png",
+        "https://static.rustore.ru/apk/2063639036/content/SCREENSHOT/21e5a68f-4399-4663-80f3-f1878834d4db.png"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "kz.mobile.mgov",
+      "name": "eGov mobile",
+      "developer": "NITEC.KZ",
+      "categoryId": "government",
+      "ageRating": "0+",
+      "iconUrl": "https://static.rustore.ru/2025/9/25/51/apk/2063659528/content/ICON/34bb59aa-9ab0-4816-8be6-5d238714ceb9.png",
+      "summary": "Мобильное приложение госуслуг eGov Mobile.",
+      "description": "Мобильный доступ к электронным государственным услугам Казахстана.",
+      "screenshots": [
+        "https://static.rustore.ru/2026/1/8/07/apk/2063659528/content/SCREENSHOT/6572b364-2176-4469-be8f-36a686adfaab.jpeg",
+        "https://static.rustore.ru/2026/1/8/77/apk/2063659528/content/SCREENSHOT/2a8ffd4f-f4fd-4746-a309-564cc3f93d4a.jpeg",
+        "https://static.rustore.ru/2026/1/8/bc/apk/2063659528/content/SCREENSHOT/08d127cf-7bd8-47c2-b047-c6b5febe8269.jpeg",
+        "https://static.rustore.ru/2026/1/8/c8/apk/2063659528/content/SCREENSHOT/828694e1-1dec-44a3-bec0-c07948b294ee.jpeg",
+        "https://static.rustore.ru/2026/1/8/9b/apk/2063659528/content/SCREENSHOT/1dcfb13d-24ed-4461-979f-49a46c2cdc7e.jpeg"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "ru.rosreestr.mobile",
+      "name": "Росреестр",
+      "developer": "Росреестр",
+      "categoryId": "government",
+      "ageRating": "0+",
+      "iconUrl": "https://static.rustore.ru/apk/1819722175/content/ICON/9fa88a3e-9464-4d31-80ea-fd5ff2cdf9aa.jpg",
+      "summary": "Мобильное приложение Официального сайта Росреестра",
+      "description": "Сервисы Росреестра для получения информации о недвижимости.",
+      "screenshots": [
+        "https://static.rustore.ru/apk/1819722175/content/SCREENSHOT/c2dfbc66-4b1f-45b0-87f7-8edba4bf3018.jpg",
+        "https://static.rustore.ru/apk/1819722175/content/SCREENSHOT/89504c5b-00f7-4f04-9742-7b5eb09ec5c8.jpg",
+        "https://static.rustore.ru/apk/1819722175/content/SCREENSHOT/bc254ebd-4385-4029-a1c0-e433e3ca6252.jpg",
+        "https://static.rustore.ru/apk/1819722175/content/SCREENSHOT/38b4e462-9934-4cce-ad1b-d3483daca527.jpg",
+        "https://static.rustore.ru/apk/1819722175/content/SCREENSHOT/86727d20-17a4-4d75-bd0f-c6eec3502a1b.jpg",
+        "https://static.rustore.ru/apk/1819722175/content/SCREENSHOT/26dd36e2-89ee-44bc-98a3-a8f7076ecd9d.jpg",
+        "https://static.rustore.ru/apk/1819722175/content/SCREENSHOT/90c98802-9703-4739-b4d8-243f11d3a8f7.jpg",
+        "https://static.rustore.ru/apk/1819722175/content/SCREENSHOT/40bdf663-8f2f-4030-953d-452fe9f5e64e.jpg"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "ru.spargo.mlk.murmansk.app",
+      "name": "МЛК Мурманской области",
+      "developer": "ГОБУЗ «МОКБ им. П.А. Баяндина»",
+      "categoryId": "government",
+      "ageRating": "0+",
+      "iconUrl": "https://static.rustore.ru/apk/1930404031/content/ICON/34b4134f-388d-4607-a5ba-577e6da102ea.png",
+      "summary": "Медицинский личный кабинет пациента",
+      "description": "Электронный медицинский кабинет пациента Мурманской области.",
+      "screenshots": [
+        "https://static.rustore.ru/apk/1930404031/content/SCREENSHOT/cf156b4b-1b4a-49e2-9ed9-085ffb524cc8.png",
+        "https://static.rustore.ru/apk/1930404031/content/SCREENSHOT/4eac33c1-3b5d-4a80-8117-f9a01bea10c3.png",
+        "https://static.rustore.ru/apk/1930404031/content/SCREENSHOT/af906041-93e6-44c3-87a5-fcdd82c178b1.png",
+        "https://static.rustore.ru/apk/1930404031/content/SCREENSHOT/5679036c-46cc-4afe-9a58-7d0baf54ebb4.png",
+        "https://static.rustore.ru/apk/1930404031/content/SCREENSHOT/d9c9dfc9-41ba-440b-a773-955020eade9f.png",
+        "https://static.rustore.ru/apk/1930404031/content/SCREENSHOT/c1bdad30-8a15-40a5-a41a-303876f5cd53.png"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "ru.mos.ourcity",
+      "name": "Наш город",
+      "developer": "Информационный город ГКУ",
+      "categoryId": "government",
+      "ageRating": "16+",
+      "iconUrl": "https://static.rustore.ru/apk/934814655/content/ICON/e9151448-c17d-47a5-811f-8e264033e041.png",
+      "summary": "«Наш город» помогает делать Москву лучше!",
+      "description": "Сервис для сообщений о проблемах городского хозяйства Москвы.",
+      "screenshots": [
+        "https://static.rustore.ru/2026/6/25/45/apk/934814655/content/SCREENSHOT/7b2e6da6-702a-4954-b48f-4eabd01848b9.jpg",
+        "https://static.rustore.ru/apk/934814655/content/SCREENSHOT/5bab921e-b75b-4fce-a2f1-d8f13f4e1bad.jpg",
+        "https://static.rustore.ru/apk/934814655/content/SCREENSHOT/4cf1e092-9b8d-401c-8fd9-824f7122c07a.jpg",
+        "https://static.rustore.ru/apk/934814655/content/SCREENSHOT/431e03ff-80e8-403e-ac39-110380331aaa.jpg",
+        "https://static.rustore.ru/apk/934814655/content/SCREENSHOT/f5f6bc72-e206-440d-96bc-60a3d299198e.jpg",
+        "https://static.rustore.ru/apk/934814655/content/SCREENSHOT/0b2d767f-8645-4c06-8ab0-a6a887f177fc.jpg",
+        "https://static.rustore.ru/apk/934814655/content/SCREENSHOT/1f0d41cf-f1e4-4520-a76b-1d8d35251dd9.jpg",
+        "https://static.rustore.ru/apk/934814655/content/SCREENSHOT/d8ba1025-9a71-4a14-ad52-59c2a488a85e.jpg",
+        "https://static.rustore.ru/apk/934814655/content/SCREENSHOT/ef5c43fc-6a26-4f6c-a825-0f76a1aa9607.jpg"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "ru.mos.polls",
+      "name": "Активный Гражданин",
+      "developer": "Информационный город ГКУ",
+      "categoryId": "government",
+      "ageRating": "0+",
+      "iconUrl": "https://static.rustore.ru/15157791-c14d-4bc5-8b04-5016ce6a167d",
+      "summary": "Электронные голосования Москвы.",
+      "description": "Голосования жителей Москвы по вопросам городской жизни.",
+      "screenshots": [
+        "https://static.rustore.ru/apk/453823/content/SCREENSHOT/26fa9cff-0c3c-4980-8337-c69454d37661.png",
+        "https://static.rustore.ru/apk/453823/content/SCREENSHOT/be5ab706-39d1-4a6f-9c30-121efaae18cf.png",
+        "https://static.rustore.ru/apk/453823/content/SCREENSHOT/8f398474-f052-40c6-aeb3-1647610c3635.png",
+        "https://static.rustore.ru/apk/453823/content/SCREENSHOT/8356bfec-26a1-450e-b667-c8958070a681.png",
+        "https://static.rustore.ru/apk/453823/content/SCREENSHOT/9b8636a9-e6f5-45c9-bb18-1294aad4168b.png",
+        "https://static.rustore.ru/apk/453823/content/SCREENSHOT/87b9368c-6bdf-4225-8847-21f0c9f2d3b5.png"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "ru.imteleport.plp2",
+      "name": "Москва Путину",
+      "developer": "Министерство цифрового развития, связи и массовых коммуникаций Российской Федерации",
+      "categoryId": "government",
+      "ageRating": "0+",
+      "iconUrl": "https://static.rustore.ru/apk/2063531369/content/ICON/ea4655cb-2534-457d-8793-ee81bb094fb8.png",
+      "summary": "Официальное приложение программы «Итоги года с Владимиром Путиным».",
+      "description": "Приложение программы «Итоги года с Владимиром Путиным».",
+      "screenshots": [
+        "https://static.rustore.ru/apk/2063531369/content/SCREENSHOT/8ae0ca78-931a-4bd5-94e1-01e55a7318f3.jpg",
+        "https://static.rustore.ru/apk/2063531369/content/SCREENSHOT/63bbc7a6-89f6-4b5d-bae9-dae98de4d529.jpg",
+        "https://static.rustore.ru/apk/2063531369/content/SCREENSHOT/fe7ab07a-8576-49ef-bc83-92975e63107e.jpg",
+        "https://static.rustore.ru/apk/2063531369/content/SCREENSHOT/2318c09b-ce37-404b-8c02-114834b8414f.jpg"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "ru.fns.billchecker.mobile.android",
+      "name": "Проверка чеков ФНС России",
+      "developer": "АО ГНИВЦ",
+      "categoryId": "government",
+      "ageRating": "0+",
+      "iconUrl": "https://static.rustore.ru/apk/2063496352/content/ICON/3367cf01-7c59-412e-b43c-1bee6ac2d16d.png",
+      "summary": "Приложение для проверки и хранения кассовых чеков",
+      "description": "Мобильный сервис ФНС для проверки кассовых чеков и их хранения.",
+      "screenshots": [
+        "https://static.rustore.ru/apk/2063496352/content/SCREENSHOT/9bee6bd3-8161-4d99-8605-e762d5b93cce.jpg",
+        "https://static.rustore.ru/apk/2063496352/content/SCREENSHOT/f188af2f-3d6e-47fd-9e41-6e03e88c823a.jpg",
+        "https://static.rustore.ru/apk/2063496352/content/SCREENSHOT/c419c30a-79b7-4f8e-8515-659636461eb8.jpg",
+        "https://static.rustore.ru/apk/2063496352/content/SCREENSHOT/1f79cd2d-1203-46f2-ac2d-6e3b4873bec5.jpg",
+        "https://static.rustore.ru/apk/2063496352/content/SCREENSHOT/7cb605ed-2ba0-44ed-a2c5-8bfdd6859842.jpg",
+        "https://static.rustore.ru/apk/2063496352/content/SCREENSHOT/dcae5368-5787-49ad-91af-f57777b87a45.jpg"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "ru.gosuslugi.migrant",
+      "name": "ruID",
+      "developer": "Министерство цифрового развития, связи и массовых коммуникаций Российской Федерации",
+      "categoryId": "government",
+      "ageRating": "0+",
+      "iconUrl": "https://static.rustore.ru/apk/2063636560/content/ICON/6431cccf-60cd-4d79-b0c5-b22d88aea170.png",
+      "summary": "Въезд в Россию по новым правилам — через цифровой профиль ruID",
+      "description": "Цифровой профиль иностранного гражданина для въезда в Россию.",
+      "screenshots": [
+        "https://static.rustore.ru/2026/6/18/22/apk/2063636560/content/SCREENSHOT/a742c03a-3a2d-49cc-b40a-fe1df6442429.png",
+        "https://static.rustore.ru/2026/6/18/66/apk/2063636560/content/SCREENSHOT/18168e6b-b18a-406e-9ee7-2c082060a9f2.png",
+        "https://static.rustore.ru/2026/6/18/0e/apk/2063636560/content/SCREENSHOT/60ae8bbe-7260-4c8c-b032-66931e79cd4a.png",
+        "https://static.rustore.ru/2026/6/18/59/apk/2063636560/content/SCREENSHOT/9fc9eceb-a4c4-48fe-8f9d-85848ff2311e.png",
+        "https://static.rustore.ru/2026/6/18/15/apk/2063636560/content/SCREENSHOT/1afedc23-8483-4a60-8261-ca41362f14dc.png",
+        "https://static.rustore.ru/2026/6/18/39/apk/2063636560/content/SCREENSHOT/17608dd5-5093-4e25-9c6e-eee6feb51829.png"
+      ],
+      "apkUrl": null
+    },
+    {
+      "packageName": "ru.finassist",
+      "name": "ЦБ онлайн",
+      "developer": "Центральный банк Российской Федерации",
+      "categoryId": "government",
+      "ageRating": "0+",
+      "iconUrl": "https://static.rustore.ru/apk/224810687/content/ICON/a53c3592-8db2-4122-a8fa-c081cd7a225d.png",
+      "summary": "Мобильное приложение «ЦБ онлайн»",
+      "description": "Мобильный сервис Банка России для взаимодействия с гражданами.",
+      "screenshots": [
+        "https://static.rustore.ru/apk/224810687/content/SCREENSHOT/b7a1da85-d9f6-4a74-a567-258bff9fa218.jpg",
+        "https://static.rustore.ru/apk/224810687/content/SCREENSHOT/8bc3a435-7f81-426e-9a1a-e6da8f67b17b.jpg",
+        "https://static.rustore.ru/apk/224810687/content/SCREENSHOT/5b6d2d3b-fca2-4026-9e99-21cf89b5e42a.jpg",
+        "https://static.rustore.ru/apk/224810687/content/SCREENSHOT/55142985-2c46-4d03-b321-4482f6d45ea9.jpg",
+        "https://static.rustore.ru/apk/224810687/content/SCREENSHOT/47174bb8-ac58-4c81-8b58-e76e4d413fd6.jpg",
+        "https://static.rustore.ru/apk/224810687/content/SCREENSHOT/771e6183-8480-4265-95e3-d9da2ad677f1.jpg"
+      ],
+      "apkUrl": null
+    }
+  ],
+  "popularAppIds": []
+}

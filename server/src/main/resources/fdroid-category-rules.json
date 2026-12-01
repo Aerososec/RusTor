@@ -1,0 +1,32 @@
+[
+  {
+    "categoryId": "games",
+    "sourceCategories": [
+      "Action Game",
+      "Board Game",
+      "Card Game",
+      "Casual Game",
+      "Educational Game",
+      "Party Game",
+      "Platformer Game",
+      "Puzzle Game",
+      "Role-Playing Game",
+      "Shooter Game",
+      "Sport Game",
+      "Strategy Game",
+      "Word Game"
+    ]
+  },
+  {
+    "categoryId": "finance",
+    "sourceCategories": ["Money", "Finance Manager"]
+  },
+  {
+    "categoryId": "transport",
+    "sourceCategories": ["Public Transport"]
+  },
+  {
+    "categoryId": "tools",
+    "sourceCategories": ["System", "Development"]
+  }
+]

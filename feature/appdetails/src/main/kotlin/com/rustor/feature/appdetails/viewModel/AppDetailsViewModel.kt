@@ -5,9 +5,12 @@ import androidx.lifecycle.viewModelScope
 import com.rustor.core.common.error.AppException
 import com.rustor.core.common.error.UiError
 import com.rustor.core.common.error.toUiError
+import com.rustor.core.domain.repository.ApkDownloadsRepository
 import com.rustor.core.domain.repository.CatalogRepository
+import com.rustor.core.domain.repository.PackageOperationsRepository
 import com.rustor.core.model.App
 import com.rustor.core.model.AppId
+import com.rustor.core.model.PackageAction
 import com.rustor.feature.appdetails.ui.AppDetailsIntent
 import com.rustor.feature.appdetails.ui.AppDetailsSideEffect
 import com.rustor.feature.appdetails.ui.AppDetailsUiState
@@ -19,17 +22,21 @@ import kotlinx.coroutines.Job
 import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
-import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.receiveAsFlow
+import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 
 @HiltViewModel(
     assistedFactory = AppDetailsViewModel.AppDetailsFactory::class,
 )
 class AppDetailsViewModel @AssistedInject constructor(
-    private val repository: CatalogRepository,
+    private val catalogRepository: CatalogRepository,
+    private val downloads: ApkDownloadsRepository,
+    private val packages: PackageOperationsRepository,
     @Assisted appIdValue: String,
 ) : ViewModel() {
 
@@ -40,7 +47,22 @@ class AppDetailsViewModel @AssistedInject constructor(
 
     private val _uiState =
         MutableStateFlow<AppDetailsUiState>(AppDetailsUiState.Loading)
-    val uiState: StateFlow<AppDetailsUiState> = _uiState.asStateFlow()
+    val uiState: StateFlow<AppDetailsUiState> =
+        combine(
+            _uiState,
+            downloads.observe(appId),
+            packages.observe(appId),
+        ) { screen, download, devicePackage ->
+            if (screen is AppDetailsUiState.Content) {
+                screen.copy(download = download, devicePackage = devicePackage)
+            } else {
+                screen
+            }
+        }.stateIn(
+            scope = viewModelScope,
+            started = SharingStarted.Eagerly,
+            initialValue = AppDetailsUiState.Loading,
+        )
 
     private val _effects =
         Channel<AppDetailsSideEffect>(Channel.BUFFERED)
@@ -53,6 +75,19 @@ class AppDetailsViewModel @AssistedInject constructor(
     fun onIntent(intent: AppDetailsIntent) {
         when (intent) {
             AppDetailsIntent.Refresh -> loadApp(forceRefresh = true)
+
+            AppDetailsIntent.StartDownload -> {
+                val content = uiState.value as? AppDetailsUiState.Content ?: return
+                downloads.start(content.app)
+            }
+
+            is AppDetailsIntent.CancelDownload -> downloads.cancel(intent.attemptId)
+
+            AppDetailsIntent.InstallPackage -> packages.start(appId, PackageAction.INSTALL)
+
+            AppDetailsIntent.UninstallPackage -> packages.start(appId, PackageAction.UNINSTALL)
+
+            AppDetailsIntent.ContinuePackageOperation -> packages.continuePending(appId)
         }
     }
 
@@ -80,7 +115,7 @@ class AppDetailsViewModel @AssistedInject constructor(
         val needsRefresh = if (forceRefresh) {
             true
         } else {
-            repository.observeApp(appId).first() == null
+            catalogRepository.observeApp(appId).first() == null
         }
 
         val refreshError = if (needsRefresh) {
@@ -93,7 +128,7 @@ class AppDetailsViewModel @AssistedInject constructor(
     }
 
     private suspend fun refreshCatalog(): UiError? = try {
-        repository.refresh(reshuffle = false)
+        catalogRepository.refresh(reshuffle = false)
         null
     } catch (error: AppException) {
         error.toUiError()
@@ -103,7 +138,7 @@ class AppDetailsViewModel @AssistedInject constructor(
         var errorForMissingApp = refreshError
         var isFirstEmission = true
 
-        repository.observeApp(appId).collect { app ->
+        catalogRepository.observeApp(appId).collect { app ->
             val snackbarError = if (isFirstEmission && app != null) {
                 refreshError
             } else {

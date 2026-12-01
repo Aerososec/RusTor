@@ -21,9 +21,11 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.res.vectorResource
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
@@ -42,6 +44,7 @@ import com.rustor.feature.categories.ui.CategoriesIntent
 import com.rustor.feature.categories.ui.CategoriesUiState
 import com.rustor.feature.categories.ui.CategorySideEffect
 import com.rustor.feature.categories.viewModel.CategoriesViewModel
+import com.rustor.core.ui.R as CoreUiR
 
 const val CATEGORIES_LIST_TAG = "categories_list"
 
@@ -202,11 +205,25 @@ private fun CategoriesList(
             RusTorCategoryCard(
                 title = category.title,
                 appCount = category.appCount,
-                icon = Icons.Filled.Star,
+                icon = categoryIcon(category.id),
                 onClick = {
                     onCategoryClick(category.id)
                 },
             )
         }
     }
+}
+
+@Composable
+private fun categoryIcon(id: CategoryId): ImageVector {
+    val resourceId = when (id.value) {
+        "finance" -> CoreUiR.drawable.ic_category_finance
+        "tools" -> CoreUiR.drawable.ic_category_tools
+        "games" -> CoreUiR.drawable.ic_category_games
+        "government" -> CoreUiR.drawable.ic_category_government
+        "transport" -> CoreUiR.drawable.ic_category_transport
+        else -> return Icons.Filled.Star
+    }
+
+    return ImageVector.vectorResource(resourceId)
 }
