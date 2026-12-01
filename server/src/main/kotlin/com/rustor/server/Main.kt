@@ -22,7 +22,7 @@ fun main() {
 
     embeddedServer(
         factory = Netty,
-        host = "127.0.0.1",
+        host = System.getenv("RUSTOR_BIND_HOST") ?: "127.0.0.1",
         port = SERVER_PORT,
     ) {
         catalogModule(catalogFile)

@@ -1,0 +1,12 @@
+**
+
+!server/
+!server/**
+
+!gradle/libs.versions.toml
+!config/detekt/detekt.yml
+
+server/.gradle/
+server/.kotlin/
+server/build/
+server/.idea/

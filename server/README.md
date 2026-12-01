@@ -1,5 +1,19 @@
 # RusTor Server
 
+## Запуск через Docker Compose
+
+Из корня репозитория запусти Docker Compose. На Windows для этого нужен Docker Desktop в режиме Linux-контейнеров. Порт 8080 на компьютере должен быть свободен.
+
+```powershell
+docker compose up --build -d
+```
+
+Открой `http://127.0.0.1:8080/api/v1/catalog` на компьютере или `http://10.0.2.2:8080/api/v1/catalog` в стандартном Android Emulator. Debug-сборка Android использует адрес эмулятора по умолчанию.
+
+Compose подключает папку `server/data` в режиме чтения. Для первого запуска подходит включённый в репозиторий `catalog.json`. Чтобы обновить данные, выполни задачу `importCatalog` по инструкции ниже. Следующий запрос получит обновлённый файл.
+
+Для просмотра логов используй `docker compose logs catalog`, для остановки — `docker compose down`.
+
 ## Проверка индекса F-Droid
 
 Источником полного индекса служит основной репозиторий `https://f-droid.org/repo/`.
