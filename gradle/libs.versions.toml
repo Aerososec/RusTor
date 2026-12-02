@@ -33,6 +33,7 @@ androidxTestRunner = "1.7.0"
 retrofit = "3.0.0"
 okhttp = "4.12.0"
 ackpine = "0.27.0"
+leakcanary = "2.14"
 
 
 [libraries]
@@ -89,6 +90,7 @@ retrofit-kotlinx-serialization = { module = "com.squareup.retrofit2:converter-ko
 okhttp = { module = "com.squareup.okhttp3:okhttp", version.ref = "okhttp" }
 ackpine-core = { module = "ru.solrudev.ackpine:ackpine-core", version.ref = "ackpine" }
 ackpine-ktx = { module = "ru.solrudev.ackpine:ackpine-ktx", version.ref = "ackpine" }
+leakcanary-android = { module = "com.squareup.leakcanary:leakcanary-android", version.ref = "leakcanary" }
 
 [bundles]
 compose-ui = [

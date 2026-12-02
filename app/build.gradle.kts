@@ -57,6 +57,8 @@ dependencies {
     implementation(libs.ackpine.core)
     implementation(libs.ackpine.ktx)
 
+    debugImplementation(libs.leakcanary.android)
+
     implementation(project(":core:common"))
     implementation(project(":core:database"))
     implementation(project(":core:domain"))
