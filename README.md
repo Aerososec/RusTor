@@ -11,12 +11,13 @@ RusTor — Android-каталог приложений по мотивам RuSto
 ## Демонстрация
 
 
-<p>
-<img width="220" alt="Витрина с карточкой приложения и фильтрами категорий" src="https://github.com/user-attachments/assets/3e9361b0-ce2e-47ef-98b4-c6b6c8cbee66" />
-<img width="220"" alt="Поиск приложений по названию с введённым запросом и результатами" src="https://github.com/user-attachments/assets/07bd1c66-16a3-436f-9457-f857ba95a5c6" />
-<img width="220" alt="Карточка приложения с прогрессом скачивания APK и кнопкой отмены" src="https://github.com/user-attachments/assets/80410d44-5c7a-4157-88f7-a4756dc3e769" />
+<p align="center">
+  <img src="docs/screenshots/showcase.png" width="31%" alt="Витрина приложений">&emsp;
+  <img src="docs/screenshots/search.png" width="31%" alt="Поиск по каталогу">&emsp;
+  <img src="docs/screenshots/apk-download.png" width="31%" alt="Карточка приложения с загрузкой APK">
 </p>
-<p><em>Витрина · Поиск по каталогу · Загрузка APK</em></p>
+
+<p align="center"><em>Витрина · Поиск по каталогу · Загрузка APK</em></p>
 
 
 **[Посмотреть видео работы приложения на Google Диске](https://drive.google.com/drive/folders/19QnAxswXNIHFdMSiaJjj2dIsYMgkVQiP?usp=sharing)**
