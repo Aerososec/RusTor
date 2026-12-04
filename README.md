@@ -1,3 +1,4 @@
+<img width="1344" height="2992" alt="Screenshot_20261204_161524" src="https://github.com/user-attachments/assets/8db69d76-6395-4666-a31e-b465d728073e" />
 # RusTor
 
 RusTor — Android-каталог приложений по мотивам RuStore. В нём можно найти приложение, посмотреть его скриншоты, скачать APK в фоне и установить на устройство.
@@ -12,9 +13,9 @@ RusTor — Android-каталог приложений по мотивам RuSto
 
 
 <p align="center">
-  <img src="docs/screenshots/showcase.png" width="31%" alt="Витрина приложений">&emsp;
-  <img src="docs/screenshots/search.png" width="31%" alt="Поиск по каталогу">&emsp;
-  <img src="docs/screenshots/apk-download.png" width="31%" alt="Карточка приложения с загрузкой APK">
+  <img src="https://github.com/user-attachments/assets/39e20216-5cea-43a2-912a-12ec5bfcc899" width="31%" alt="Витрина приложений">&emsp;
+  <img src="https://github.com/user-attachments/assets/06590bdf-06a5-4a32-9a70-f18df2cf31ed" width="31%" alt="Поиск по каталогу">&emsp;
+  <img src="https://github.com/user-attachments/assets/2aa4fbea-bf09-492f-a06a-b3811606b31e" width="31%" alt="Карточка приложения с загрузкой APK">
 </p>
 
 <p align="center"><em>Витрина · Поиск по каталогу · Загрузка APK</em></p>
