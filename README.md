@@ -1,4 +1,3 @@
-<img width="1344" height="2992" alt="Screenshot_20261204_161524" src="https://github.com/user-attachments/assets/8db69d76-6395-4666-a31e-b465d728073e" />
 # RusTor
 
 RusTor — Android-каталог приложений по мотивам RuStore. В нём можно найти приложение, посмотреть его скриншоты, скачать APK в фоне и установить на устройство.
